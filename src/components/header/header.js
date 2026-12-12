@@ -1,5 +1,5 @@
 import { html, LitElement } from 'lit';
-import css from './header.css?type=raw';
+import css from './header.css?type=text';
 // import logo from './logo.png';
 
 class HeaderComponent extends LitElement {

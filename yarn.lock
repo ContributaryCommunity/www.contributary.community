@@ -222,17 +222,17 @@
   dependencies:
     "@types/chai" "^4.2.12"
 
-"@greenwood/cli@^0.34.0":
-  version "0.34.0"
-  resolved "https://registry.yarnpkg.com/@greenwood/cli/-/cli-0.34.0.tgz#b4832d157b49f5dd9d46016d35eb7cde64d51183"
-  integrity sha512-yPJLRpdHMlhhRSLpfxe5E+1toLEXKzypYamW8y7CNS2GlPzfY4PIGbGZEjEaVQZTVx36hYaTZY91W/qASg7vbA==
+"@greenwood/cli@^0.35.0-alpha.6":
+  version "0.35.0-alpha.6"
+  resolved "https://registry.yarnpkg.com/@greenwood/cli/-/cli-0.35.0-alpha.6.tgz#0a2ca456c084d6eef29809734f31910daa7c50db"
+  integrity sha512-82LDFVsvHDqlA/EO29gc9cc2rpUkArqBGzMRTvZHkRu3zQ1Ng72jZEeoOvV+MlDNaShzzFEbpQpuXr1LnNwa7w==
   dependencies:
     "@rollup/plugin-commonjs" "^28.0.0"
     "@rollup/plugin-node-resolve" "^15.0.0"
     "@rollup/plugin-terser" "^0.4.4"
     acorn "^8.14.0"
     acorn-walk "^8.3.4"
-    amaro "^1.1.1"
+    amaro "^1.3.0"
     css-tree "^3.0.0"
     es-module-shims "^1.8.3"
     front-matter "^4.0.2"
@@ -241,32 +241,31 @@
     livereload "^0.9.1"
     node-html-parser "^7.0.1"
     rollup "^4.59.0"
-    urlpattern-polyfill "^10.1.0"
-    wc-compiler "~0.22.2"
+    wc-compiler "~0.24.0"
 
-"@greenwood/plugin-google-analytics@^0.34.0":
-  version "0.34.0"
-  resolved "https://registry.yarnpkg.com/@greenwood/plugin-google-analytics/-/plugin-google-analytics-0.34.0.tgz#aa35756488991d10da94386e8e2068b60c362cde"
-  integrity sha512-DGdDiFB0kERdIv06a+7Lq+BFxg+hqDMTtijOQ9jPR+EeEGm1kSwfeiSOOFhOOS7uTqHk4oq3CVL0vHT38YdS5Q==
+"@greenwood/plugin-google-analytics@^0.35.0-alpha.6":
+  version "0.35.0-alpha.6"
+  resolved "https://registry.yarnpkg.com/@greenwood/plugin-google-analytics/-/plugin-google-analytics-0.35.0-alpha.6.tgz#a777730cf31eaa56451125d501883fbad88084d5"
+  integrity sha512-7FnHqoXv7XQrmQVw2CUNJcrnBn/PYUqpHmTPGF0cOFPP/4cXo6hhnqWADyfnVjWyPmW3mmerNCCHf24AhjGUsA==
 
-"@greenwood/plugin-import-raw@^0.34.0":
-  version "0.34.0"
-  resolved "https://registry.yarnpkg.com/@greenwood/plugin-import-raw/-/plugin-import-raw-0.34.0.tgz#8ce8322ae398c3f9063d72edea057b5544200ae1"
-  integrity sha512-uiBJVXFcCvqP0dK2oFD1MpDnhsBPPNIFUEbuh2lL0oKwB8QCdUJey77g6n83OJ4JGuRj3usi4ZCE3P34b79z0w==
+"@greenwood/plugin-import-text@^0.35.0-alpha.6":
+  version "0.35.0-alpha.6"
+  resolved "https://registry.yarnpkg.com/@greenwood/plugin-import-text/-/plugin-import-text-0.35.0-alpha.6.tgz#8ec0b77b9a0612aeea98e844e9a5a2f8d0f6f9f2"
+  integrity sha512-VMDWWrsbptmktf8f2E56zNUQdenzFlph7NdNZpMfCg1E5ilcdz1EMrt/F+vJ8LoT/TOtK+eK9ViJDDWS5ANWtw==
   dependencies:
     node-html-parser "^7.0.1"
 
-"@greenwood/plugin-polyfills@^0.34.0":
-  version "0.34.0"
-  resolved "https://registry.yarnpkg.com/@greenwood/plugin-polyfills/-/plugin-polyfills-0.34.0.tgz#0b3ef94665cde37d17214cdae2bcdf61a6c22232"
-  integrity sha512-+Eru2WkJZ/WeTqH4Y7nBzH62SGkBNGPSl8sT6s4nN8RzIX9Gv0FCz7NAbZPxk7zGo4ScHwIi0tn5WIO1AFc7HA==
+"@greenwood/plugin-polyfills@^0.35.0-alpha.6":
+  version "0.35.0-alpha.6"
+  resolved "https://registry.yarnpkg.com/@greenwood/plugin-polyfills/-/plugin-polyfills-0.35.0-alpha.6.tgz#7c5605af5656c8b96825805591fbbe639a040cfa"
+  integrity sha512-vt1fHvS2nLR/hQB2+yzhArWGB5tLBgOQh+M3TigB+gcHACuaO1w1clyM4NUIlYvao0we3vLxL97UP4ra3swubw==
   dependencies:
     "@webcomponents/webcomponentsjs" "^2.6.0"
 
-"@greenwood/plugin-postcss@^0.34.0":
-  version "0.34.0"
-  resolved "https://registry.yarnpkg.com/@greenwood/plugin-postcss/-/plugin-postcss-0.34.0.tgz#987b2beac37666490f8578f519efbff80dd90bb0"
-  integrity sha512-36AmvWDrEYnc1iVlWEghmyNq1KBXAATbI/Nicxf1eUuKTQ/5lsPWJ1CXHTUVZD59T1EeUUS9tDGzGez/6OCv9w==
+"@greenwood/plugin-postcss@^0.35.0-alpha.6":
+  version "0.35.0-alpha.6"
+  resolved "https://registry.yarnpkg.com/@greenwood/plugin-postcss/-/plugin-postcss-0.35.0-alpha.6.tgz#589687a5e9949b1baccc7119c9436882500f8e47"
+  integrity sha512-uCeZdoCQMLuX8PhsslOCK6o7uxWQbp3qpZTb43N1tdKeJEfovZe5pUYg1qjo3voIScxudeF7exFI8zFRAMPQIw==
   dependencies:
     postcss "^8.4.49"
     postcss-import "^16.1.0"
@@ -407,10 +406,10 @@
   resolved "https://registry.yarnpkg.com/@pkgjs/parseargs/-/parseargs-0.11.0.tgz#a77ea742fab25775145434eb1d2328cf5013ac33"
   integrity sha512-+1VkjdD0QBLPodGrJUeqarH8VAIvQODIbwh9XpP5Syisf7YoQgsJKPNFoqqLQlu+VQ/tVSshMR6loPMn8U+dPg==
 
-"@projectevergreen/acorn-jsx-esm@~0.1.0":
-  version "0.1.0"
-  resolved "https://registry.yarnpkg.com/@projectevergreen/acorn-jsx-esm/-/acorn-jsx-esm-0.1.0.tgz#9870be988907048b5b432425d6157b84f8e4fdef"
-  integrity sha512-ZBSkr0e2M4ylq74dTGHSkWI2dF3Mz8zwBLyzIXZMftecKDADcsCTj7bWltVgtdl8Rh4+bmY1jNWUw7AlSV/r7A==
+"@projectevergreen/acorn-jsx-esm@~0.1.1":
+  version "0.1.1"
+  resolved "https://registry.yarnpkg.com/@projectevergreen/acorn-jsx-esm/-/acorn-jsx-esm-0.1.1.tgz#49e8850b491c1ae65f1b8e7c5dadd51c6eec00ec"
+  integrity sha512-Qlq6Sx7Uv4JXFWp8KsxuP7npJaJeXfz+16vPQXZVdPzL1i36O0cnBfzYzss2Viu81b1e1KvHqUvJOOxGIf/tAg==
 
 "@rollup/plugin-commonjs@^28.0.0":
   version "28.0.2"
@@ -1138,10 +1137,10 @@ ajv@^8.0.1:
     json-schema-traverse "^1.0.0"
     require-from-string "^2.0.2"
 
-amaro@^1.1.1:
-  version "1.1.1"
-  resolved "https://registry.yarnpkg.com/amaro/-/amaro-1.1.1.tgz#2ec4f2a6710e2fd703fb0af2a43bf0da6a778483"
-  integrity sha512-0+T4jGuJcCLqq/tyAXZHspTn1cCt2G8wLY0gjO/03uRf/q6B/HzsFJSYo83ge9eVGz0yaQ2uUCw/KS6mrjpTIA==
+amaro@^1.3.0:
+  version "1.3.0"
+  resolved "https://registry.yarnpkg.com/amaro/-/amaro-1.3.0.tgz#3aff2af94e69a67986e9c7361298328e707352ae"
+  integrity sha512-AuQra8VNxiToMaXpQWLEeDZZqo13unyNvKq81VhdtIh0cO9ZE+fElw+rpwrdVwjzomaqB40bin8ycHmoLlhvoQ==
 
 ansi-escapes@^4.3.0:
   version "4.3.2"
@@ -4507,11 +4506,6 @@ uri-js@^4.2.2:
   dependencies:
     punycode "^2.1.0"
 
-urlpattern-polyfill@^10.1.0:
-  version "10.1.0"
-  resolved "https://registry.yarnpkg.com/urlpattern-polyfill/-/urlpattern-polyfill-10.1.0.tgz#1b2517e614136c73ba32948d5e7a3a063cba8e74"
-  integrity sha512-IGjKp/o0NL3Bso1PymYURCJxMPNAf/ILOpendP9f5B6e1rTJgdgiOvgfoT8VxCAdY+Wisb9uhGaJJf3yZ2V9nw==
-
 util-deprecate@^1.0.1, util-deprecate@^1.0.2:
   version "1.0.2"
   resolved "https://registry.yarnpkg.com/util-deprecate/-/util-deprecate-1.0.2.tgz#450d4dc9fa70de732762fbd2d4a28981419a0ccf"
@@ -4531,12 +4525,12 @@ vary@^1.1.2:
   resolved "https://registry.yarnpkg.com/vary/-/vary-1.1.2.tgz#2299f02c6ded30d4a5961b0b9f74524a18f634fc"
   integrity sha512-BNGbWLfd0eUPabhkXUVm0j8uuvREyTh5ovRa/dyow/BqAbZJyC+5fU+IzQOzmAKzYqYRAISoRhdQr3eIZ/PXqg==
 
-wc-compiler@~0.22.2:
-  version "0.22.2"
-  resolved "https://registry.yarnpkg.com/wc-compiler/-/wc-compiler-0.22.2.tgz#44c078aa7fd3fd8732ad18ed384b1683feeef9e5"
-  integrity sha512-FxBXvk1DAx8OUgTzcS88tXzcnB4rETt19Up182nyW2FzcJBxP3CUCnGYDkHXk63gDCBIjhjKd3IXVPuCI1Q5Ww==
+wc-compiler@~0.24.0:
+  version "0.24.0"
+  resolved "https://registry.yarnpkg.com/wc-compiler/-/wc-compiler-0.24.0.tgz#a65245712c2f3898bc5e80a4865a50ae971bc9e7"
+  integrity sha512-D1hHTdu+OJn3+ZQy3wuRjWMN2dr0u9PXSkwXiPRRFYeG+S4wl96KAI1PjzdYkjDicyIORGbifEdV/IZP1Bk0wg==
   dependencies:
-    "@projectevergreen/acorn-jsx-esm" "~0.1.0"
+    "@projectevergreen/acorn-jsx-esm" "~0.1.1"
     acorn "^8.14.0"
     acorn-walk "^8.3.4"
     astring "^1.9.0"

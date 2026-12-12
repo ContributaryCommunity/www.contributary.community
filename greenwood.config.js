@@ -1,5 +1,5 @@
 import { greenwoodPluginGoogleAnalytics } from '@greenwood/plugin-google-analytics';
-import { greenwoodPluginImportRaw } from '@greenwood/plugin-import-raw';
+import { greenwoodPluginImportText } from '@greenwood/plugin-import-text';
 import { greenwoodPluginPolyfills } from '@greenwood/plugin-polyfills';
 import { greenwoodPluginPostCss } from '@greenwood/plugin-postcss';
 
@@ -34,7 +34,7 @@ export default {
 
   plugins: [
     greenwoodPluginPostCss(),
-    greenwoodPluginImportRaw(),
+    greenwoodPluginImportText(),
     greenwoodPluginPolyfills(),
     greenwoodPluginGoogleAnalytics({
       analyticsId: 'G-0F85VEMETN'

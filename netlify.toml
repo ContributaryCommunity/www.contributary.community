@@ -6,7 +6,7 @@
   skip_processing = true
 
 [build.environment]
-  NODE_VERSION = "22.x"
+  NODE_VERSION = "24.13.1"
 
 [[redirects]]
   from = "/api/*"
