@@ -42,6 +42,7 @@
     "@esm-bundle/chai": "^4.3.4",
     "@greenwood/cli": "^0.35.0-alpha.6",
     "@greenwood/plugin-google-analytics": "^0.35.0-alpha.6",
+    "@greenwood/plugin-import-text": "^0.35.0-alpha.6",
     "@greenwood/plugin-polyfills": "^0.35.0-alpha.6",
     "@greenwood/plugin-postcss": "^0.35.0-alpha.6",
     "@ls-lint/ls-lint": "^1.10.0",
@@ -53,7 +54,6 @@
     "postcss-nested": "^4.1.2",
     "sinon": "^11.1.1",
     "stylelint": "^16.10.0",
-    "stylelint-config-recommended": "^14.0.1",
-    "@greenwood/plugin-import-text": "^0.35.0-alpha.6"
+    "stylelint-config-recommended": "^14.0.1"
   }
 }
