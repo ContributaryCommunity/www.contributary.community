@@ -1,10 +1,10 @@
 import { defaultReporter } from '@web/test-runner';
 import fs from 'fs/promises';
-import { greenwoodPluginImportRaw } from '@greenwood/plugin-import-raw';
+import { greenwoodPluginImportText } from '@greenwood/plugin-import-text';
 import { junitReporter } from '@web/test-runner-junit-reporter';
 
 // create a direct instance of ImportCssResource
-const importRawResource = greenwoodPluginImportRaw()[0].provider({});
+const importRawResource = greenwoodPluginImportText()[0].provider({});
 
 export default {
   files: './src/**/*.spec.js',

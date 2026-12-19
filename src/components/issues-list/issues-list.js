@@ -1,5 +1,5 @@
 import { html, LitElement } from 'lit';
-import css from './issues-list.css?type=raw';
+import css from './issues-list.css?type=text';
 
 class IssuesListComponent extends LitElement {
 
