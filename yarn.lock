@@ -222,10 +222,10 @@
   dependencies:
     "@types/chai" "^4.2.12"
 
-"@greenwood/cli@^0.35.0-alpha.6":
-  version "0.35.0-alpha.6"
-  resolved "https://registry.yarnpkg.com/@greenwood/cli/-/cli-0.35.0-alpha.6.tgz#0a2ca456c084d6eef29809734f31910daa7c50db"
-  integrity sha512-82LDFVsvHDqlA/EO29gc9cc2rpUkArqBGzMRTvZHkRu3zQ1Ng72jZEeoOvV+MlDNaShzzFEbpQpuXr1LnNwa7w==
+"@greenwood/cli@^0.35.0":
+  version "0.35.0"
+  resolved "https://registry.yarnpkg.com/@greenwood/cli/-/cli-0.35.0.tgz#9c3168f96bd9aad49958c722e3bbd798c43a8230"
+  integrity sha512-xQoCjw+qN4ngSjCiWC8X07+3bkJATCjJziZnS1AYPMDL0sjNudx2kXcXf/wVnGK5eKk75MJut94hi/ZRoCJpsg==
   dependencies:
     "@rollup/plugin-commonjs" "^28.0.0"
     "@rollup/plugin-node-resolve" "^15.0.0"
@@ -243,29 +243,29 @@
     rollup "^4.59.0"
     wc-compiler "~0.24.0"
 
-"@greenwood/plugin-google-analytics@^0.35.0-alpha.6":
-  version "0.35.0-alpha.6"
-  resolved "https://registry.yarnpkg.com/@greenwood/plugin-google-analytics/-/plugin-google-analytics-0.35.0-alpha.6.tgz#a777730cf31eaa56451125d501883fbad88084d5"
-  integrity sha512-7FnHqoXv7XQrmQVw2CUNJcrnBn/PYUqpHmTPGF0cOFPP/4cXo6hhnqWADyfnVjWyPmW3mmerNCCHf24AhjGUsA==
+"@greenwood/plugin-google-analytics@^0.35.0":
+  version "0.35.0"
+  resolved "https://registry.yarnpkg.com/@greenwood/plugin-google-analytics/-/plugin-google-analytics-0.35.0.tgz#100bfb2ad7d1c1441799a0ac3fee4f11660c54b4"
+  integrity sha512-YeLA9JOp3WkUr00d93cp9i6sfeoCOKacJdHEBhtKb61ai4nwY5oXDPBmYt+d8RJJChi0Lv1m82GwkHD0bUYs+g==
 
-"@greenwood/plugin-import-text@^0.35.0-alpha.6":
-  version "0.35.0-alpha.6"
-  resolved "https://registry.yarnpkg.com/@greenwood/plugin-import-text/-/plugin-import-text-0.35.0-alpha.6.tgz#8ec0b77b9a0612aeea98e844e9a5a2f8d0f6f9f2"
-  integrity sha512-VMDWWrsbptmktf8f2E56zNUQdenzFlph7NdNZpMfCg1E5ilcdz1EMrt/F+vJ8LoT/TOtK+eK9ViJDDWS5ANWtw==
+"@greenwood/plugin-import-text@^0.35.0":
+  version "0.35.0"
+  resolved "https://registry.yarnpkg.com/@greenwood/plugin-import-text/-/plugin-import-text-0.35.0.tgz#a25338f2db5273ae112b8c2da9025803b2432418"
+  integrity sha512-EdjeQAF1vgOOPatLIAFKyqVPa07WknaproMAwi0ffhThXQEIVHjB6Da0Wi+MtD89SEYscaG/0Dkf4vnG1QPM4w==
   dependencies:
     node-html-parser "^7.0.1"
 
-"@greenwood/plugin-polyfills@^0.35.0-alpha.6":
-  version "0.35.0-alpha.6"
-  resolved "https://registry.yarnpkg.com/@greenwood/plugin-polyfills/-/plugin-polyfills-0.35.0-alpha.6.tgz#7c5605af5656c8b96825805591fbbe639a040cfa"
-  integrity sha512-vt1fHvS2nLR/hQB2+yzhArWGB5tLBgOQh+M3TigB+gcHACuaO1w1clyM4NUIlYvao0we3vLxL97UP4ra3swubw==
+"@greenwood/plugin-polyfills@^0.35.0":
+  version "0.35.0"
+  resolved "https://registry.yarnpkg.com/@greenwood/plugin-polyfills/-/plugin-polyfills-0.35.0.tgz#51ba64703f4a513cadb195938e03e42e6901d613"
+  integrity sha512-KR8UpTkWwsFGhvzbajsakD/jh8JN3yxDC+ymA6WXCmmOOHz3lWp++GkKXJvC2Ae00uKloDxOXZ5Sykj/OxiMlA==
   dependencies:
     "@webcomponents/webcomponentsjs" "^2.6.0"
 
-"@greenwood/plugin-postcss@^0.35.0-alpha.6":
-  version "0.35.0-alpha.6"
-  resolved "https://registry.yarnpkg.com/@greenwood/plugin-postcss/-/plugin-postcss-0.35.0-alpha.6.tgz#589687a5e9949b1baccc7119c9436882500f8e47"
-  integrity sha512-uCeZdoCQMLuX8PhsslOCK6o7uxWQbp3qpZTb43N1tdKeJEfovZe5pUYg1qjo3voIScxudeF7exFI8zFRAMPQIw==
+"@greenwood/plugin-postcss@^0.35.0":
+  version "0.35.0"
+  resolved "https://registry.yarnpkg.com/@greenwood/plugin-postcss/-/plugin-postcss-0.35.0.tgz#445d434aa76f58ea6c05e15528735b1d2312686c"
+  integrity sha512-nhm2fbEU4LebaXiUfpdYvLDXB/ka62rpmTWNLz5SALBDtGe5UgWaryE+OZYZordY0rdn6vTMWktf497JtiZ0Nw==
   dependencies:
     postcss "^8.4.49"
     postcss-import "^16.1.0"
